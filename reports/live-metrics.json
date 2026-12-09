@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "scored_issues": 55,
-  "pending_issues": 0,
-  "frozen_issues": 55,
+  "pending_issues": 1,
+  "frozen_issues": 56,
   "models": {
     "xgboost": {
       "hits": 36,
