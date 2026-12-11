@@ -1,24 +1,24 @@
 # 3dtong-v2 — 逐期事前预测与模型擂台
 
 <!-- 3DTONG_LATEST_START -->
-## 最新一期事前预测｜第 2026331 期
+## 最新一期事前预测｜第 2026332 期
 
-**验证集选定模型：frequency-30 → `834`**
+**验证集选定模型：frequency-30 → `830`**
 
-- **预测时已知至：** 第 2026330 期
-- **原始封存时间（北京时间）：** 2026-12-11 03:54:57
+- **预测时已知至：** 第 2026331 期
+- **原始封存时间（北京时间）：** 2026-12-12 05:06:10
 
 | 模型 | 三个候选数字 |
 |---|---:|
-| xgboost | **827** |
-| lightgbm | **871** |
-| catboost | **863** |
-| ensemble | **873** |
-| dtong-main10 | **134** |
-| frequency-30（验证集选定） | **834** |
-| random-control-v1 | **451** |
+| xgboost | **836** |
+| lightgbm | **368** |
+| catboost | **836** |
+| ensemble | **386** |
+| dtong-main10 | **013** |
+| frequency-30（验证集选定） | **830** |
+| random-control-v1 | **231** |
 
-[本期预测详情](predictions/live/history/2026331.md) · [最新预测页面](predictions/live/LATEST.md) · [往期全部记录](predictions/live/HISTORY.md) · [实战排行榜](reports/live-leaderboard.md)
+[本期预测详情](predictions/live/history/2026332.md) · [最新预测页面](predictions/live/LATEST.md) · [往期全部记录](predictions/live/HISTORY.md) · [实战排行榜](reports/live-leaderboard.md)
 
 说明：仅展示开奖前已封存的三个不同候选数字，不展示实际开奖号码。这不是开奖结果或中奖保证；模型尚无经过确认的预测优势。
 <!-- 3DTONG_LATEST_END -->
