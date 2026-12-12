@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "scored_issues": 57,
-  "pending_issues": 1,
+  "scored_issues": 58,
+  "pending_issues": 0,
   "frozen_issues": 58,
   "models": {
     "xgboost": {
       "hits": 37,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "lightgbm": {
       "hits": 38,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "catboost": {
       "hits": 38,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "ensemble": {
       "hits": 37,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "dtong-main10": {
       "hits": 41,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "frequency-30": {
       "hits": 41,
-      "published": 57,
-      "attempted": 57,
+      "published": 58,
+      "attempted": 58,
       "unavailable": 0
     },
     "random-control-v1": {
       "hits": 41,
-      "published": 56,
-      "attempted": 56,
+      "published": 57,
+      "attempted": 57,
       "unavailable": 0
     },
     "opencode/big-pickle": {
