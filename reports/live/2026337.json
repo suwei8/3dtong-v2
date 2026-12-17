@@ -1,0 +1,14 @@
+{
+  "target_issue": "2026337",
+  "frozen_at": "2026-12-16T19:29:43.464026+00:00",
+  "source_cutoff": "2026336",
+  "scores": {
+    "xgboost": true,
+    "lightgbm": true,
+    "catboost": false,
+    "ensemble": false,
+    "dtong-main10": true,
+    "frequency-30": true,
+    "random-control-v1": true
+  }
+}
