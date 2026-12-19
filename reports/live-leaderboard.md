@@ -11,23 +11,35 @@
 | opencode/cat-jam-free | 1 | 1 | 100.00% | 20.7%–100.0% | 24 | 23 |
 | opencode/nemotron-3-ultra-free | 5 | 6 | 83.33% | 43.6%–97.0% | 24 | 18 |
 | opencode/longcat-2.5-preview-free | 4 | 5 | 80.00% | 37.6%–96.4% | 24 | 19 |
-| random-control-v1 | 46 | 63 | 73.02% | 61.0%–82.4% | 63 | 0 |
-| dtong-main10 | 46 | 64 | 71.88% | 59.9%–81.4% | 64 | 0 |
+| random-control-v1 | 47 | 64 | 73.44% | 61.5%–82.7% | 64 | 0 |
+| dtong-main10 | 47 | 65 | 72.31% | 60.4%–81.7% | 65 | 0 |
 | opencode/deepseek-v4.1-flash-free | 5 | 7 | 71.43% | 35.9%–91.8% | 16 | 9 |
-| frequency-30 | 44 | 64 | 68.75% | 56.6%–78.8% | 64 | 0 |
+| frequency-30 | 44 | 65 | 67.69% | 55.6%–77.8% | 65 | 0 |
 | opencode/nemotron-3.5-lightning-free | 6 | 9 | 66.67% | 35.4%–87.9% | 24 | 15 |
-| xgboost | 42 | 64 | 65.62% | 53.4%–76.1% | 64 | 0 |
-| catboost | 41 | 64 | 64.06% | 51.8%–74.7% | 64 | 0 |
-| lightgbm | 41 | 64 | 64.06% | 51.8%–74.7% | 64 | 0 |
-| ensemble | 39 | 64 | 60.94% | 48.7%–71.9% | 64 | 0 |
+| xgboost | 42 | 65 | 64.62% | 52.5%–75.1% | 65 | 0 |
+| catboost | 41 | 65 | 63.08% | 50.9%–73.8% | 65 | 0 |
+| lightgbm | 41 | 65 | 63.08% | 50.9%–73.8% | 65 | 0 |
+| ensemble | 39 | 65 | 60.00% | 47.9%–71.0% | 65 | 0 |
 | ml-opencode-hybrid | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
 | opencode-consensus | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
 | opencode/mimo-v2.6-flash-free | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
 | opencode/big-pickle | 8 | 14 | 57.14% | 32.6%–78.6% | 24 | 10 |
+| kilo-consensus | 0 | 0 | — | — | 1 | 1 |
+| kilo/cohere/north-mini-code:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/dots-studio/dots-3-note-preview:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/kilo-auto/free | 0 | 0 | — | — | 1 | 1 |
+| kilo/liquid/lfm-3-1.7b:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/nvidia/nemotron-3-ultra-550b-a55b:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/nvidia/nemotron-3.5-lightning:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/nvidia/nemotron-3.5-super-vl:free | 0 | 0 | — | — | 1 | 1 |
+| kilo/openrouter/free | 0 | 0 | — | — | 1 | 1 |
+| kilo/reflection/beam-free | 0 | 0 | — | — | 1 | 1 |
+| ml-kilo-hybrid | 0 | 0 | — | — | 1 | 1 |
 | opencode/step-5-preview-free | 0 | 0 | — | — | 24 | 24 |
 
-已评分期数：**64**。
-待开奖或待评分期数：**1**。
+已评分期数：**65**。
+待开奖或待评分期数：**0**。
 
 随机选择 3 个不同数字、至少命中开奖号中 1 个数字的理论基准：**65.7%**（假设开奖数字独立且均匀分布）。
 不同模型的有效预测次数可能不同，尤其在样本很少时，不应直接把命中率排名视为模型优劣结论。
