@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "type": "optional-kilo-contestants-v1",
+  "target_issue": "2026341",
+  "known_through_issue": "2026340",
+  "generated_at_utc": "2026-12-20T20:17:07.229245+00:00",
+  "classical_frozen_at_utc": "2026-12-20T16:22:02.120551+00:00",
+  "models": {},
+  "kilo_challengers": {
+    "kilo/cohere/north-mini-code:free": {
+      "status": "skipped",
+      "reason": "Kilo model ID missing or unavailable (404)"
+    },
+    "kilo/dots-studio/dots-3-note-preview:free": {
+      "status": "skipped",
+      "reason": "Kilo model ID missing or unavailable (404)"
+    },
+    "kilo/kilo-auto/free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/liquid/lfm-3-1.7b:free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/nvidia/nemotron-3.5-lightning:free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/nvidia/nemotron-3.5-super-vl:free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/openrouter/free": {
+      "status": "skipped",
+      "reason": "Kilo free-model rate limit (429), quota or credits"
+    },
+    "kilo/reflection/beam-free": {
+      "status": "skipped",
+      "reason": "Kilo model ID missing or unavailable (404)"
+    }
+  },
+  "derived_challengers": {
+    "kilo-consensus": {
+      "status": "skipped",
+      "contributors": [],
+      "reason": "require 3 verified models; got 0"
+    },
+    "ml-kilo-hybrid": {
+      "status": "skipped",
+      "contributors": [],
+      "reason": "require 3 verified models; got 0"
+    }
+  },
+  "notes": "Independently sealed optional votes; never edit parent ML prediction."
+}
