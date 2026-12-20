@@ -2,15 +2,15 @@
   "schema": 1,
   "kind": "prospective-joint-coverage-descriptive",
   "coverage_start_issue": "2026274",
-  "completed_source_issues": 66,
-  "sealed_completed_issues": 65,
-  "scored_completed_issues": 65,
+  "completed_source_issues": 67,
+  "sealed_completed_issues": 66,
+  "scored_completed_issues": 66,
   "missed_completed_issues": [
     "2026277"
   ],
   "sealed_but_unscored_issues": [],
-  "forecast_coverage_pct": 98.48,
-  "scoring_coverage_pct": 98.48,
+  "forecast_coverage_pct": 98.51,
+  "scoring_coverage_pct": 98.51,
   "planned_pair_start_issue": "2026284",
   "paired_target": 200,
   "pairs": {
