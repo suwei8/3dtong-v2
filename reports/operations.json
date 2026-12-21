@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-20T18:18:38.106608+00:00",
+  "generated_at_utc": "2026-12-21T04:55:09.991395+00:00",
   "health": "attention_required",
   "problem_codes": [
     "COMPLETED_ISSUES_WITHOUT_FROZEN_FORECAST"
@@ -8,7 +8,7 @@
   "private_source": "suwei8/pinble-data/data/k3_full_history.csv",
   "private_csv_included": false,
   "source_commit_at_utc": "2026-12-20T13:21:45+00:00",
-  "source_age_hours": 4.95,
+  "source_age_hours": 15.56,
   "freshness_threshold_hours": 36,
   "latest_completed_issue": "2026340",
   "next_issue_from_latest_result": "2026341",
@@ -19,8 +19,8 @@
   "next_forecast_first_git_commit_at_utc": "2026-12-20T16:22:02+00:00",
   "next_forecast_generation_delay_from_current_source_minutes": 180.3,
   "next_forecast_creation_to_git_commit_seconds": null,
-  "next_optional_forecast_frozen": false,
-  "next_optional_created_at_utc": null,
+  "next_optional_forecast_frozen": true,
+  "next_optional_created_at_utc": "2026-12-20T20:17:07.229245+00:00",
   "completed_issues_monitored": 67,
   "missed_completed_forecasts": [
     "2026277"
