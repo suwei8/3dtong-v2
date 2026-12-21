@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "scored_issues": 66,
-  "pending_issues": 1,
+  "scored_issues": 67,
+  "pending_issues": 0,
   "frozen_issues": 67,
   "models": {
     "xgboost": {
-      "hits": 42,
-      "published": 66,
-      "attempted": 66,
+      "hits": 43,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "lightgbm": {
-      "hits": 41,
-      "published": 66,
-      "attempted": 66,
+      "hits": 42,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "catboost": {
       "hits": 41,
-      "published": 66,
-      "attempted": 66,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "ensemble": {
-      "hits": 39,
-      "published": 66,
-      "attempted": 66,
+      "hits": 40,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "dtong-main10": {
-      "hits": 48,
-      "published": 66,
-      "attempted": 66,
+      "hits": 49,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "frequency-30": {
-      "hits": 44,
-      "published": 66,
-      "attempted": 66,
+      "hits": 45,
+      "published": 67,
+      "attempted": 67,
       "unavailable": 0
     },
     "random-control-v1": {
-      "hits": 48,
-      "published": 65,
-      "attempted": 65,
+      "hits": 49,
+      "published": 66,
+      "attempted": 66,
       "unavailable": 0
     },
     "opencode/big-pickle": {
@@ -121,74 +121,74 @@
     "kilo/cohere/north-mini-code:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/dots-studio/dots-3-note-preview:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/kilo-auto/free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/liquid/lfm-3-1.7b:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/nvidia/nemotron-3-ultra-550b-a55b:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/nvidia/nemotron-3.5-lightning:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/nvidia/nemotron-3.5-super-vl:free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/openrouter/free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo/reflection/beam-free": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "kilo-consensus": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     },
     "ml-kilo-hybrid": {
       "hits": 0,
       "published": 0,
-      "attempted": 1,
-      "unavailable": 1
+      "attempted": 2,
+      "unavailable": 2
     }
   },
   "random_baseline": 0.657
