@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at_utc": "2026-12-23T19:55:16.842264+00:00",
+  "generated_at_utc": "2026-12-24T05:38:00.418476+00:00",
   "health": "attention_required",
   "problem_codes": [
     "COMPLETED_ISSUES_WITHOUT_FROZEN_FORECAST"
@@ -8,7 +8,7 @@
   "private_source": "suwei8/pinble-data/data/k3_full_history.csv",
   "private_csv_included": false,
   "source_commit_at_utc": "2026-12-23T13:21:38+00:00",
-  "source_age_hours": 6.56,
+  "source_age_hours": 16.27,
   "freshness_threshold_hours": 36,
   "latest_completed_issue": "2026343",
   "next_issue_from_latest_result": "2026344",
