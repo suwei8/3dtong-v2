@@ -1,19 +1,19 @@
 # 3dtong-v2 live forecast
 
-**Next target issue: 2026347**
-Latest known completed issue: 2026346
-Frozen: 2026-12-26T16:59:41.407625+00:00
+**Next target issue: 2026348**
+Latest known completed issue: 2026347
+Frozen: 2026-12-27T16:16:57.319610+00:00
 Validation-selected statistical model: frequency-30
 
 | Contestant | Three distinct digits |
 |---|---|
-| xgboost | 387 |
-| lightgbm | 837 |
-| catboost | 876 |
-| ensemble | 873 |
-| dtong-main10 | 134 |
+| xgboost | 375 |
+| lightgbm | 753 |
+| catboost | 873 |
+| ensemble | 738 |
+| dtong-main10 | 015 |
 | frequency-30 | 375 |
-| random-control-v1 | 258 |
+| random-control-v1 | 356 |
 
 [查看全部往期预测与命中结果](HISTORY.md)
 
