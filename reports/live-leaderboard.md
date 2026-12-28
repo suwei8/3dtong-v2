@@ -11,35 +11,35 @@
 | opencode/cat-jam-free | 1 | 1 | 100.00% | 20.7%–100.0% | 24 | 23 |
 | opencode/nemotron-3-ultra-free | 5 | 6 | 83.33% | 43.6%–97.0% | 24 | 18 |
 | opencode/longcat-2.5-preview-free | 4 | 5 | 80.00% | 37.6%–96.4% | 24 | 19 |
-| dtong-main10 | 55 | 73 | 75.34% | 64.4%–83.8% | 73 | 0 |
+| dtong-main10 | 56 | 74 | 75.68% | 64.8%–84.0% | 74 | 0 |
 | opencode/deepseek-v4.1-flash-free | 5 | 7 | 71.43% | 35.9%–91.8% | 16 | 9 |
-| random-control-v1 | 51 | 72 | 70.83% | 59.5%–80.1% | 72 | 0 |
-| frequency-30 | 49 | 73 | 67.12% | 55.7%–76.8% | 73 | 0 |
+| random-control-v1 | 52 | 73 | 71.23% | 60.0%–80.3% | 73 | 0 |
+| frequency-30 | 50 | 74 | 67.57% | 56.3%–77.1% | 74 | 0 |
 | opencode/nemotron-3.5-lightning-free | 6 | 9 | 66.67% | 35.4%–87.9% | 24 | 15 |
-| lightgbm | 46 | 73 | 63.01% | 51.5%–73.2% | 73 | 0 |
-| xgboost | 46 | 73 | 63.01% | 51.5%–73.2% | 73 | 0 |
+| lightgbm | 47 | 74 | 63.51% | 52.1%–73.6% | 74 | 0 |
+| xgboost | 47 | 74 | 63.51% | 52.1%–73.6% | 74 | 0 |
 | ml-opencode-hybrid | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
 | opencode-consensus | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
 | opencode/mimo-v2.6-flash-free | 9 | 15 | 60.00% | 35.7%–80.2% | 24 | 9 |
-| catboost | 43 | 73 | 58.90% | 47.4%–69.5% | 73 | 0 |
-| ensemble | 43 | 73 | 58.90% | 47.4%–69.5% | 73 | 0 |
+| catboost | 44 | 74 | 59.46% | 48.1%–69.9% | 74 | 0 |
+| ensemble | 44 | 74 | 59.46% | 48.1%–69.9% | 74 | 0 |
 | opencode/big-pickle | 8 | 14 | 57.14% | 32.6%–78.6% | 24 | 10 |
-| kilo-consensus | 0 | 0 | — | — | 2 | 2 |
-| kilo/cohere/north-mini-code:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/dots-studio/dots-3-note-preview:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/kilo-auto/free | 0 | 0 | — | — | 2 | 2 |
-| kilo/liquid/lfm-3-1.7b:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/nvidia/nemotron-3-ultra-550b-a55b:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/nvidia/nemotron-3.5-lightning:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/nvidia/nemotron-3.5-super-vl:free | 0 | 0 | — | — | 2 | 2 |
-| kilo/openrouter/free | 0 | 0 | — | — | 2 | 2 |
-| kilo/reflection/beam-free | 0 | 0 | — | — | 2 | 2 |
-| ml-kilo-hybrid | 0 | 0 | — | — | 2 | 2 |
+| kilo-consensus | 0 | 0 | — | — | 3 | 3 |
+| kilo/cohere/north-mini-code:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/dots-studio/dots-3-note-preview:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/kilo-auto/free | 0 | 0 | — | — | 3 | 3 |
+| kilo/liquid/lfm-3-1.7b:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/nvidia/nemotron-3-ultra-550b-a55b:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/nvidia/nemotron-3.5-lightning:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/nvidia/nemotron-3.5-super-vl:free | 0 | 0 | — | — | 3 | 3 |
+| kilo/openrouter/free | 0 | 0 | — | — | 3 | 3 |
+| kilo/reflection/beam-free | 0 | 0 | — | — | 3 | 3 |
+| ml-kilo-hybrid | 0 | 0 | — | — | 3 | 3 |
 | opencode/step-5-preview-free | 0 | 0 | — | — | 24 | 24 |
 
-已评分期数：**73**。
-待开奖或待评分期数：**1**。
+已评分期数：**74**。
+待开奖或待评分期数：**0**。
 
 随机选择 3 个不同数字、至少命中开奖号中 1 个数字的理论基准：**65.7%**（假设开奖数字独立且均匀分布）。
 不同模型的有效预测次数可能不同，尤其在样本很少时，不应直接把命中率排名视为模型优劣结论。
