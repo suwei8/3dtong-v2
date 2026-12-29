@@ -1,0 +1,81 @@
+{
+  "schema": 5,
+  "type": "prospective-next-issue",
+  "generated_at_utc": "2026-12-29T17:20:13.612365+00:00",
+  "target_issue": "2026350",
+  "known_through_issue": "2026349",
+  "source_sha256": "cb6b2901170f0c22b9e35c39e6dee98b0416c9795bb5416cfa860e8c9984b854",
+  "pending_source_record": false,
+  "validation": {
+    "xgboost": {
+      "validation_hit_rate": 0.63875,
+      "validation_n": 800
+    },
+    "lightgbm": {
+      "validation_hit_rate": 0.6625,
+      "validation_n": 800
+    },
+    "catboost": {
+      "validation_hit_rate": 0.65125,
+      "validation_n": 800
+    },
+    "ensemble": {
+      "validation_hit_rate": 0.65625,
+      "validation_n": 800
+    },
+    "dtong-main10": {
+      "validation_hit_rate": 0.62875,
+      "validation_n": 800
+    },
+    "frequency-30": {
+      "validation_hit_rate": 0.7,
+      "validation_n": 800
+    },
+    "random-theory": {
+      "validation_hit_rate": 0.657,
+      "validation_n": 0,
+      "note": "iid uniform mathematical baseline"
+    }
+  },
+  "validation_selected_model": "frequency-30",
+  "control_algorithm": "sha256-rank-v1",
+  "research_protocol": "first-200-valid-prospective-issues-v1",
+  "models": {
+    "xgboost": [
+      3,
+      7,
+      2
+    ],
+    "lightgbm": [
+      7,
+      3,
+      8
+    ],
+    "catboost": [
+      3,
+      8,
+      9
+    ],
+    "ensemble": [
+      3,
+      7,
+      8
+    ],
+    "dtong-main10": [
+      2,
+      3,
+      4
+    ],
+    "frequency-30": [
+      3,
+      9,
+      7
+    ],
+    "random-control-v1": [
+      1,
+      5,
+      6
+    ]
+  },
+  "notes": "Only actual successful anonymous CLI JSON responses enter optional forecasts; no model has proven an edge."
+}
